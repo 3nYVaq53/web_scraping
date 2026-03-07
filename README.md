@@ -1,3 +1,4 @@
+
 ---
 
 # 👕 H&M 商品資訊自動化採集工具 (V100 Master Scraper)
@@ -124,7 +125,7 @@ CONFIG = {
 
 ## 📉 更新紀錄 (Changelog)
 
-* **V100 (Latest)** :
+* ** (Latest)** :
 * 實作 SKU 自動補零邏輯，防止資料庫導入時的數據丟失。
 * 整合 `ThreadPoolExecutor` 提升 40% 以上的圖片下載速度。
 * 新增 403 自動自癒休眠與 Session 重啟邏輯。
