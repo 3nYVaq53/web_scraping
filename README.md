@@ -1,5 +1,3 @@
-這是一份為您的專案量身打造、具備專業開發水準的 `README.md` 內容。我採用了結構化的分層標題與嚴謹的敘述風格，確保符合您作為資深架構師與研發工程師的專業形象。
-
 ---
 
 # 👕 H&M 商品資訊自動化採集工具 (V100 Master Scraper)
@@ -138,3 +136,4 @@ CONFIG = {
 1. *Python Web Scraping with Selenium and undetected-chromedriver* , documentation, 2024.
 2. *Efficient Data Ingestion for Machine Learning* , Data Engineering Quarterly.
 3. *H&M Web API structure and frontend patterns analysis* .
+
